@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://radio-iqra-bf-site.fly.dev/sitemap-index.xml
